@@ -1,0 +1,33 @@
+# Build outputs
+*.exe
+*.out
+*.o
+*.obj
+
+# Generated experiment artifacts
+csv/*
+!csv/.gitkeep
+charts/*
+!charts/.gitkeep
+*.xlsx
+*.docx
+*.pdf
+*.zip
+
+# Private submission files
+*student-id*
+*student-name*
+*private*
+*submission*
+*report-final*
+
+# Runtime/dependency folders
+node_modules/
+__pycache__/
+*.pyc
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
