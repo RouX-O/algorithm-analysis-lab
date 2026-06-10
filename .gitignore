@@ -5,10 +5,7 @@
 *.obj
 
 # Generated experiment artifacts
-csv/*
-!csv/.gitkeep
-charts/*
-!charts/.gitkeep
+# Sanitized CSV data and chart PNGs are tracked for reproducibility.
 *.xlsx
 *.docx
 *.pdf

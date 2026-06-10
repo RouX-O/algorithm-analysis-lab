@@ -1,0 +1,5 @@
+algorithm,validation_executed,small_executed,large_executed,large_not_executed,rule
+蛮力法,1,5,0,45,大规模跳过：2^n 解空间不可承受
+动态规划,1,5,10,35,超过 n*C 转移或重构位集内存阈值时跳过
+贪心法,1,5,45,0,大规模全部执行；启发式可行解
+回溯法,1,5,0,45,大规模跳过：2^n 解空间不可承受

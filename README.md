@@ -31,9 +31,9 @@ scripts/
 docs/
   privacy.md               Public-repository privacy policy
 csv/
-  .gitkeep                 Generated CSV files are ignored by default
+  generated experiment CSV files
 charts/
-  .gitkeep                 Generated chart images are ignored by default
+  generated chart PNG files
 ```
 
 ## Build and Run
@@ -56,7 +56,7 @@ The optional seed argument controls reproducibility. The default seed in the sou
 
 ## Generate Local Artifacts
 
-The generated CSV, charts, DOCX, XLSX, and ZIP files are local artifacts and are ignored by git.
+The sanitized CSV files and chart PNGs in this repository are generated experiment data. Private local artifacts such as DOCX reports, XLSX submission files, ZIP packages, and course PDFs are intentionally ignored by git.
 
 ```powershell
 python scripts\generate_artifacts.py
@@ -64,6 +64,18 @@ node scripts\build_workbook.mjs
 ```
 
 The artifact scripts use placeholder student information by default. Keep personal reports and submission packages out of the public repository.
+
+## Included Data
+
+This repository includes the reproducible CSV outputs and chart images needed to audit the experiment:
+
+- Sorting comparison counts and two `n=100` random trials.
+- Merge Sort and Quick Sort recursion-size records.
+- Small-scale 0-1 knapsack results for all four algorithms.
+- Large-scale 0-1 knapsack results with honest `executed`, `validation_executed`, and `not_executed` status values.
+- Generated item tables and selected-item detail files.
+
+The data are randomly generated with a fixed seed and do not contain personal identifiers.
 
 ## Privacy
 

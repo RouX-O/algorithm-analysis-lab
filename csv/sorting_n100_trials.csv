@@ -1,0 +1,3 @@
+trial,dataset_file,bubble_comparisons,merge_comparisons,quick_comparisons
+1,csv/sorting_n100_dataset_1.csv,4950,536,596
+2,csv/sorting_n100_dataset_2.csv,4950,538,637

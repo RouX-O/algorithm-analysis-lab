@@ -1,0 +1,21 @@
+case_index,n,capacity,total_weight_all,algorithm,status,selected_ids,selected_count,total_weight,total_value,execution_time_ms,estimated_memory_bytes,selection_file,notes
+1,5,64,214,bruteforce,executed,"1 4 5",3,55,669.61,0.001,100,csv/selections/small_bruteforce_n5_C64.csv,small-scale full execution
+1,5,64,214,dynamic_programming,executed,"1 4 5",3,55,669.61,0.000,641,csv/selections/small_dynamic_programming_n5_C64.csv,small-scale full execution
+1,5,64,214,greedy,executed,"1 4 5",3,55,669.61,0.000,100,csv/selections/small_greedy_n5_C64.csv,small-scale full execution
+1,5,64,214,backtracking,executed,"1 4 5",3,55,669.61,0.000,148,csv/selections/small_backtracking_n5_C64.csv,small-scale full execution
+2,10,139,463,bruteforce,executed,"1 3 5 7",4,137,2789.69,0.028,200,csv/selections/small_bruteforce_n10_C139.csv,small-scale full execution
+2,10,139,463,dynamic_programming,executed,"1 3 5 7",4,137,2789.69,0.002,1455,csv/selections/small_dynamic_programming_n10_C139.csv,small-scale full execution
+2,10,139,463,greedy,executed,"1 3 5 9",4,131,2729.79,0.001,200,csv/selections/small_greedy_n10_C139.csv,small-scale full execution
+2,10,139,463,backtracking,executed,"1 3 5 7",4,137,2789.69,0.002,288,csv/selections/small_backtracking_n10_C139.csv,small-scale full execution
+3,15,187,624,bruteforce,executed,"1 3 7 8 9 10 12 14",8,184,4090.23,1.463,300,csv/selections/small_bruteforce_n15_C187.csv,small-scale full execution
+3,15,187,624,dynamic_programming,executed,"1 3 7 8 9 10 12 14",8,184,4090.23,0.004,2097,csv/selections/small_dynamic_programming_n15_C187.csv,small-scale full execution
+3,15,187,624,greedy,executed,"1 3 4 7 8 9 12 14",8,182,4076.80,0.002,300,csv/selections/small_greedy_n15_C187.csv,small-scale full execution
+3,15,187,624,backtracking,executed,"1 3 7 8 9 10 12 14",8,184,4090.23,0.014,428,csv/selections/small_backtracking_n15_C187.csv,small-scale full execution
+4,20,352,1172,bruteforce,executed,"2 7 8 10 11 13 15 20",8,351,5619.55,50.078,400,csv/selections/small_bruteforce_n20_C352.csv,small-scale full execution
+4,20,352,1172,dynamic_programming,executed,"2 7 8 10 11 13 15 20",8,351,5619.55,0.006,4027,csv/selections/small_dynamic_programming_n20_C352.csv,small-scale full execution
+4,20,352,1172,greedy,executed,"2 7 8 10 11 13 14 15",8,328,5526.98,0.002,400,csv/selections/small_greedy_n20_C352.csv,small-scale full execution
+4,20,352,1172,backtracking,executed,"2 7 8 10 11 13 15 20",8,351,5619.55,0.112,568,csv/selections/small_backtracking_n20_C352.csv,small-scale full execution
+5,25,392,1306,bruteforce,executed,"2 4 5 8 9 10 13 16 19 21 22 23",12,367,9216.90,2034.045,500,csv/selections/small_bruteforce_n25_C392.csv,small-scale full execution
+5,25,392,1306,dynamic_programming,executed,"2 4 5 8 9 10 13 16 19 21 22 23",12,367,9216.90,0.008,4773,csv/selections/small_dynamic_programming_n25_C392.csv,small-scale full execution
+5,25,392,1306,greedy,executed,"2 4 5 8 9 10 13 16 19 21 22 23",12,367,9216.90,0.002,500,csv/selections/small_greedy_n25_C392.csv,small-scale full execution
+5,25,392,1306,backtracking,executed,"2 4 5 8 9 10 13 16 19 21 22 23",12,367,9216.90,0.912,708,csv/selections/small_backtracking_n25_C392.csv,small-scale full execution

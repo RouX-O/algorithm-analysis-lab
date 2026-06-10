@@ -1,0 +1,6 @@
+key,value
+random_seed,20260609
+timing_method,high_resolution_monotonic_clock_ms
+dp_transition_limit,120000000
+dp_choice_memory_limit_bytes,230686720
+total_generation_and_experiment_time_ms,4040.255

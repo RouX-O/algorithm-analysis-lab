@@ -1,0 +1,185 @@
+case_index,n,capacity,algorithm,status,selected_count,total_weight,total_value,execution_time_ms,estimated_memory_bytes,selection_file,notes
+0,5,10,bruteforce,validation_executed,3,8,15.00,0.001,100,,built_in_example
+0,5,10,dynamic_programming,validation_executed,3,8,15.00,0.000,175,,built_in_example
+0,5,10,greedy,validation_executed,3,8,15.00,0.000,100,,built_in_example
+0,5,10,backtracking,validation_executed,3,8,15.00,0.000,148,,built_in_example
+1,1000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+1,1000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+1,1000,10000,dynamic_programming,executed,405,10000,268969.79,7.324,1346133,csv/selections/dp_case01_n1000_C10000.csv,1D DP with bitset reconstruction
+1,1000,10000,greedy,executed,405,9992,268867.02,0.148,20000,csv/selections/greedy_case01_n1000_C10000.csv,value-density heuristic; not guaranteed optimal
+1,1000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+1,1000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+1,1000,100000,dynamic_programming,executed,1000,49180,545271.53,105.290,13316133,csv/selections/dp_case01_n1000_C100000.csv,1D DP with bitset reconstruction
+1,1000,100000,greedy,executed,1000,49180,545271.53,0.143,20000,csv/selections/greedy_case01_n1000_C100000.csv,value-density heuristic; not guaranteed optimal
+1,1000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+1,1000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+1,1000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,133012133,,not executed: estimated DP transitions 1000000000 exceed limit 120000000
+1,1000,1000000,greedy,executed,1000,49180,545271.53,0.142,20000,csv/selections/greedy_case01_n1000_C1000000.csv,value-density heuristic; not guaranteed optimal
+2,2000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+2,2000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+2,2000,10000,dynamic_programming,executed,570,10000,390911.76,12.158,2612258,csv/selections/dp_case02_n2000_C10000.csv,1D DP with bitset reconstruction
+2,2000,10000,greedy,executed,572,9998,390874.70,0.299,40000,csv/selections/greedy_case02_n2000_C10000.csv,value-density heuristic; not guaranteed optimal
+2,2000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+2,2000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+2,2000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,25824258,,not executed: estimated DP transitions 200000000 exceed limit 120000000
+2,2000,100000,greedy,executed,1994,99971,1112606.41,0.298,40000,csv/selections/greedy_case02_n2000_C100000.csv,value-density heuristic; not guaranteed optimal
+2,2000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+2,2000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+2,2000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,258024258,,not executed: estimated DP transitions 2000000000 exceed limit 120000000
+2,2000,1000000,greedy,executed,2000,100540,1113281.00,0.302,40000,csv/selections/greedy_case02_n2000_C1000000.csv,value-density heuristic; not guaranteed optimal
+3,3000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+3,3000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+3,3000,10000,dynamic_programming,executed,676,10000,464609.82,20.831,3878383,csv/selections/dp_case03_n3000_C10000.csv,1D DP with bitset reconstruction
+3,3000,10000,greedy,executed,677,9996,464518.00,0.468,60000,csv/selections/greedy_case03_n3000_C10000.csv,value-density heuristic; not guaranteed optimal
+3,3000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+3,3000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+3,3000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,38336383,,not executed: estimated DP transitions 300000000 exceed limit 120000000
+3,3000,100000,greedy,executed,2312,99990,1469097.16,0.466,60000,csv/selections/greedy_case03_n3000_C100000.csv,value-density heuristic; not guaranteed optimal
+3,3000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+3,3000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+3,3000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,383036383,,not executed: estimated DP transitions 3000000000 exceed limit 120000000
+3,3000,1000000,greedy,executed,3000,151353,1661325.47,0.463,60000,csv/selections/greedy_case03_n3000_C1000000.csv,value-density heuristic; not guaranteed optimal
+4,40000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+4,40000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+4,40000,10000,dynamic_programming,not_executed,0,0,0.00,0.000,50565008,,not executed: estimated DP transitions 400000000 exceed limit 120000000
+4,40000,10000,greedy,executed,2374,10000,1622016.85,8.794,800000,csv/selections/greedy_case04_n40000_C10000.csv,value-density heuristic; not guaranteed optimal
+4,40000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+4,40000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+4,40000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,501285008,,not executed: estimated DP transitions 4000000000 exceed limit 120000000
+4,40000,100000,greedy,executed,7939,99997,5372504.19,8.993,800000,csv/selections/greedy_case04_n40000_C100000.csv,value-density heuristic; not guaranteed optimal
+4,40000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+4,40000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+4,40000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,5008485008,,not executed: estimated DP transitions 40000000000 exceed limit 120000000
+4,40000,1000000,greedy,executed,25767,999992,17182480.15,10.939,800000,csv/selections/greedy_case04_n40000_C1000000.csv,value-density heuristic; not guaranteed optimal
+5,5000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+5,5000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+5,5000,10000,dynamic_programming,executed,878,10000,594388.68,28.439,6410633,csv/selections/dp_case05_n5000_C10000.csv,1D DP with bitset reconstruction
+5,5000,10000,greedy,executed,878,9998,594329.69,0.822,100000,csv/selections/greedy_case05_n5000_C10000.csv,value-density heuristic; not guaranteed optimal
+5,5000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+5,5000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+5,5000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,63360633,,not executed: estimated DP transitions 500000000 exceed limit 120000000
+5,5000,100000,greedy,executed,2826,99995,1906852.08,0.828,100000,csv/selections/greedy_case05_n5000_C100000.csv,value-density heuristic; not guaranteed optimal
+5,5000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+5,5000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+5,5000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,633060633,,not executed: estimated DP transitions 5000000000 exceed limit 120000000
+5,5000,1000000,greedy,executed,5000,254367,2748468.20,0.837,100000,csv/selections/greedy_case05_n5000_C1000000.csv,value-density heuristic; not guaranteed optimal
+6,6000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+6,6000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+6,6000,10000,dynamic_programming,executed,966,10000,655596.71,30.130,7676758,csv/selections/dp_case06_n6000_C10000.csv,1D DP with bitset reconstruction
+6,6000,10000,greedy,executed,966,9999,655541.80,1.003,120000,csv/selections/greedy_case06_n6000_C10000.csv,value-density heuristic; not guaranteed optimal
+6,6000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+6,6000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+6,6000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,75872758,,not executed: estimated DP transitions 600000000 exceed limit 120000000
+6,6000,100000,greedy,executed,3145,99998,2117068.93,0.998,120000,csv/selections/greedy_case06_n6000_C100000.csv,value-density heuristic; not guaranteed optimal
+6,6000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+6,6000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+6,6000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,758072758,,not executed: estimated DP transitions 6000000000 exceed limit 120000000
+6,6000,1000000,greedy,executed,6000,299041,3302329.40,1.016,120000,csv/selections/greedy_case06_n6000_C1000000.csv,value-density heuristic; not guaranteed optimal
+7,7000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+7,7000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+7,7000,10000,dynamic_programming,executed,1036,10000,688281.33,34.987,8942883,csv/selections/dp_case07_n7000_C10000.csv,1D DP with bitset reconstruction
+7,7000,10000,greedy,executed,1038,10000,688275.87,1.355,140000,csv/selections/greedy_case07_n7000_C10000.csv,value-density heuristic; not guaranteed optimal
+7,7000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+7,7000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+7,7000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,88384883,,not executed: estimated DP transitions 700000000 exceed limit 120000000
+7,7000,100000,greedy,executed,3341,99999,2239003.52,1.231,140000,csv/selections/greedy_case07_n7000_C100000.csv,value-density heuristic; not guaranteed optimal
+7,7000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+7,7000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+7,7000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,883084883,,not executed: estimated DP transitions 7000000000 exceed limit 120000000
+7,7000,1000000,greedy,executed,7000,353930,3839354.08,1.338,140000,csv/selections/greedy_case07_n7000_C1000000.csv,value-density heuristic; not guaranteed optimal
+8,8000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+8,8000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+8,8000,10000,dynamic_programming,executed,1085,10000,746608.89,38.788,10209008,csv/selections/dp_case08_n8000_C10000.csv,1D DP with bitset reconstruction
+8,8000,10000,greedy,executed,1085,10000,746593.51,1.378,160000,csv/selections/greedy_case08_n8000_C10000.csv,value-density heuristic; not guaranteed optimal
+8,8000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+8,8000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+8,8000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,100897008,,not executed: estimated DP transitions 800000000 exceed limit 120000000
+8,8000,100000,greedy,executed,3589,99996,2445423.04,1.389,160000,csv/selections/greedy_case08_n8000_C100000.csv,value-density heuristic; not guaranteed optimal
+8,8000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+8,8000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+8,8000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,1008097008,,not executed: estimated DP transitions 8000000000 exceed limit 120000000
+8,8000,1000000,greedy,executed,8000,403119,4412783.89,1.382,160000,csv/selections/greedy_case08_n8000_C1000000.csv,value-density heuristic; not guaranteed optimal
+9,9000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+9,9000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+9,9000,10000,dynamic_programming,executed,1143,10000,774857.94,48.092,11475133,csv/selections/dp_case09_n9000_C10000.csv,1D DP with bitset reconstruction
+9,9000,10000,greedy,executed,1145,9998,774778.03,2.440,180000,csv/selections/greedy_case09_n9000_C10000.csv,value-density heuristic; not guaranteed optimal
+9,9000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+9,9000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+9,9000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,113409133,,not executed: estimated DP transitions 900000000 exceed limit 120000000
+9,9000,100000,greedy,executed,3755,99995,2545720.92,2.926,180000,csv/selections/greedy_case09_n9000_C100000.csv,value-density heuristic; not guaranteed optimal
+9,9000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+9,9000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+9,9000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,1133109133,,not executed: estimated DP transitions 9000000000 exceed limit 120000000
+9,9000,1000000,greedy,executed,9000,456681,4964726.89,1.619,180000,csv/selections/greedy_case09_n9000_C1000000.csv,value-density heuristic; not guaranteed optimal
+10,10000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+10,10000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+10,10000,10000,dynamic_programming,executed,1256,10000,846312.47,50.822,12741258,csv/selections/dp_case10_n10000_C10000.csv,1D DP with bitset reconstruction
+10,10000,10000,greedy,executed,1258,10000,846303.64,1.795,200000,csv/selections/greedy_case10_n10000_C10000.csv,value-density heuristic; not guaranteed optimal
+10,10000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+10,10000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+10,10000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,125921258,,not executed: estimated DP transitions 1000000000 exceed limit 120000000
+10,10000,100000,greedy,executed,4033,99995,2697774.55,1.885,200000,csv/selections/greedy_case10_n10000_C100000.csv,value-density heuristic; not guaranteed optimal
+10,10000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+10,10000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+10,10000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,1258121258,,not executed: estimated DP transitions 10000000000 exceed limit 120000000
+10,10000,1000000,greedy,executed,10000,506985,5459452.35,1.750,200000,csv/selections/greedy_case10_n10000_C1000000.csv,value-density heuristic; not guaranteed optimal
+11,20000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+11,20000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+11,20000,10000,dynamic_programming,not_executed,0,0,0.00,0.000,25322508,,not executed: estimated DP transitions 200000000 exceed limit 120000000
+11,20000,10000,greedy,executed,1708,10000,1160617.44,3.706,400000,csv/selections/greedy_case11_n20000_C10000.csv,value-density heuristic; not guaranteed optimal
+11,20000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+11,20000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+11,20000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,251042508,,not executed: estimated DP transitions 2000000000 exceed limit 120000000
+11,20000,100000,greedy,executed,5666,100000,3809098.39,3.723,400000,csv/selections/greedy_case11_n20000_C100000.csv,value-density heuristic; not guaranteed optimal
+11,20000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+11,20000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+11,20000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,2508242508,,not executed: estimated DP transitions 20000000000 exceed limit 120000000
+11,20000,1000000,greedy,executed,19922,999953,10957373.05,3.757,400000,csv/selections/greedy_case11_n20000_C1000000.csv,value-density heuristic; not guaranteed optimal
+12,40000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+12,40000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+12,40000,10000,dynamic_programming,not_executed,0,0,0.00,0.000,50565008,,not executed: estimated DP transitions 400000000 exceed limit 120000000
+12,40000,10000,greedy,executed,2377,10000,1630274.51,8.136,800000,csv/selections/greedy_case12_n40000_C10000.csv,value-density heuristic; not guaranteed optimal
+12,40000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+12,40000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+12,40000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,501285008,,not executed: estimated DP transitions 4000000000 exceed limit 120000000
+12,40000,100000,greedy,executed,7962,99999,5364227.90,8.113,800000,csv/selections/greedy_case12_n40000_C100000.csv,value-density heuristic; not guaranteed optimal
+12,40000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+12,40000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+12,40000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,5008485008,,not executed: estimated DP transitions 40000000000 exceed limit 120000000
+12,40000,1000000,greedy,executed,25690,999993,17072014.96,9.222,800000,csv/selections/greedy_case12_n40000_C1000000.csv,value-density heuristic; not guaranteed optimal
+13,80000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+13,80000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+13,80000,10000,dynamic_programming,not_executed,0,0,0.00,0.000,101050008,,not executed: estimated DP transitions 800000000 exceed limit 120000000
+13,80000,10000,greedy,executed,3224,10000,2205898.26,16.627,1600000,csv/selections/greedy_case13_n80000_C10000.csv,value-density heuristic; not guaranteed optimal
+13,80000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+13,80000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+13,80000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,1001770008,,not executed: estimated DP transitions 8000000000 exceed limit 120000000
+13,80000,100000,greedy,executed,10959,100000,7387974.91,16.824,1600000,csv/selections/greedy_case13_n80000_C100000.csv,value-density heuristic; not guaranteed optimal
+13,80000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+13,80000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+13,80000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,10008970008,,not executed: estimated DP transitions 80000000000 exceed limit 120000000
+13,80000,1000000,greedy,executed,35670,999997,23982084.36,18.617,1600000,csv/selections/greedy_case13_n80000_C1000000.csv,value-density heuristic; not guaranteed optimal
+14,160000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+14,160000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+14,160000,10000,dynamic_programming,not_executed,0,0,0.00,0.000,202020008,,not executed: estimated DP transitions 1600000000 exceed limit 120000000
+14,160000,10000,greedy,executed,4342,10000,3023059.20,36.039,3200000,csv/selections/greedy_case14_n160000_C10000.csv,value-density heuristic; not guaranteed optimal
+14,160000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+14,160000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+14,160000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,2002740008,,not executed: estimated DP transitions 16000000000 exceed limit 120000000
+14,160000,100000,greedy,executed,15336,100000,10437934.38,36.032,3200000,csv/selections/greedy_case14_n160000_C100000.csv,value-density heuristic; not guaranteed optimal
+14,160000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+14,160000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+14,160000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,20009940008,,not executed: estimated DP transitions 160000000000 exceed limit 120000000
+14,160000,1000000,greedy,executed,50364,999998,34011056.71,37.925,3200000,csv/selections/greedy_case14_n160000_C1000000.csv,value-density heuristic; not guaranteed optimal
+15,320000,10000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+15,320000,10000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+15,320000,10000,dynamic_programming,not_executed,0,0,0.00,0.000,403960008,,not executed: estimated DP transitions 3200000000 exceed limit 120000000
+15,320000,10000,greedy,executed,5711,10000,4061554.26,51.746,6400000,csv/selections/greedy_case15_n320000_C10000.csv,value-density heuristic; not guaranteed optimal
+15,320000,100000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+15,320000,100000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+15,320000,100000,dynamic_programming,not_executed,0,0,0.00,0.000,4004680008,,not executed: estimated DP transitions 32000000000 exceed limit 120000000
+15,320000,100000,greedy,executed,21342,100000,14533228.64,51.457,6400000,csv/selections/greedy_case15_n320000_C100000.csv,value-density heuristic; not guaranteed optimal
+15,320000,1000000,bruteforce,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+15,320000,1000000,backtracking,not_executed,0,0,0.00,0.000,0,,not executed due to exponential complexity for n >= 1000
+15,320000,1000000,dynamic_programming,not_executed,0,0,0.00,0.000,40011880008,,not executed: estimated DP transitions 320000000000 exceed limit 120000000
+15,320000,1000000,greedy,executed,70824,999997,47777446.17,52.160,6400000,csv/selections/greedy_case15_n320000_C1000000.csv,value-density heuristic; not guaranteed optimal

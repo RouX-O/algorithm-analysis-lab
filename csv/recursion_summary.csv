@@ -1,0 +1,15 @@
+algorithm,n,recursive_call_count,max_size,min_size,mean_size,unit_size_calls
+Merge Sort,10,19,10,1,2.32,10
+Merge Sort,100,199,100,1,3.88,100
+Merge Sort,1000,1999,1000,1,5.49,1000
+Merge Sort,2000,3999,2000,1,5.99,2000
+Merge Sort,5000,9999,5000,1,6.68,5000
+Merge Sort,10000,19999,10000,1,7.18,10000
+Merge Sort,100000,199999,100000,1,8.84,100000
+Quick Sort,10,10,10,1,3.70,4
+Quick Sort,100,100,100,1,8.18,36
+Quick Sort,1000,1000,1000,1,10.80,336
+Quick Sort,2000,2000,2000,1,12.68,672
+Quick Sort,5000,5000,5000,1,15.31,1682
+Quick Sort,10000,10000,10000,1,16.54,3355
+Quick Sort,100000,100000,100000,1,21.15,33318
