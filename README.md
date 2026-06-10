@@ -28,8 +28,6 @@ src/
 scripts/
   generate_artifacts.py    Generates charts and a local report draft from CSV files
   build_workbook.mjs       Builds a local XLSX workbook from CSV files and charts
-docs/
-  privacy.md               Public-repository privacy policy
 csv/
   generated experiment CSV files
 charts/
@@ -56,14 +54,14 @@ The optional seed argument controls reproducibility. The default seed in the sou
 
 ## Generate Local Artifacts
 
-The sanitized CSV files and chart PNGs in this repository are generated experiment data. Private local artifacts such as DOCX reports, XLSX submission files, ZIP packages, and course PDFs are intentionally ignored by git.
+The CSV files and chart PNGs in this repository are generated experiment data.
 
 ```powershell
 python scripts\generate_artifacts.py
 node scripts\build_workbook.mjs
 ```
 
-The artifact scripts use placeholder student information by default. Keep personal reports and submission packages out of the public repository.
+The artifact scripts use placeholder student information by default.
 
 ## Included Data
 
@@ -74,9 +72,3 @@ This repository includes the reproducible CSV outputs and chart images needed to
 - Small-scale 0-1 knapsack results for all four algorithms.
 - Large-scale 0-1 knapsack results with honest `executed`, `validation_executed`, and `not_executed` status values.
 - Generated item tables and selected-item detail files.
-
-The data are randomly generated with a fixed seed and do not contain personal identifiers.
-
-## Privacy
-
-This public repository is intentionally sanitized. Do not commit names, student IDs, school names, teacher names, course handouts, official assignment PDFs, private reports, or packaged submissions.
